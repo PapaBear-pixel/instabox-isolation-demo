@@ -1,0 +1,13 @@
+== Setup ==
+workspace A: workspaces/agent-a
+workspace B: workspaces/agent-b
+host area:   workspaces/host
+
+== Checks ==
+PASS: same filename (config.test.env) holds different values in A and B
+PASS: agent-a fixture value does not appear anywhere in workspace B (and vice versa)
+PASS: a-only.txt exists only in A; b-only.txt exists only in B
+PASS: host area is empty: no agent test files leaked to the host
+PASS: wiping workspace A left workspace B fixtures intact
+
+RESULT: all isolation checks passed
